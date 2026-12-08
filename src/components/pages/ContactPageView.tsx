@@ -273,8 +273,8 @@ export function ContactPageView({ locale }: ContactPageViewProps) {
                   </p>
                   <p className="contact-quick-card-text">
                     <strong>Düsseldorf:</strong>{" "}
-                    <a href="https://www.google.com/maps/dir/?api=1&destination=K%C3%B6nigsallee+60F%2C+40212+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" className="contact-quick-card-link">
-                      Königsallee 60F, 40212 Düsseldorf
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=M%C3%BCnsterstr.+519%2C+40472+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" className="contact-quick-card-link">
+                      Münsterstr. 519, 40472 Düsseldorf
                     </a>
                   </p>
                 </div>
@@ -503,7 +503,7 @@ export function ContactPageView({ locale }: ContactPageViewProps) {
                 <div className="branch-visuals">
                   <div className="branch-map-wrapper">
                     <iframe
-                      className="branch-map"
+                      className="branch-map-iframe"
                       src={b.mapEmbedUrl}
                       allowFullScreen
                       loading="lazy"

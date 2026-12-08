@@ -335,7 +335,7 @@ export function LegacyHomePageView({ locale }: LegacyHomePageViewProps) {
               </div>
             </div>
 
-            {/* Right Column: Interactive Regional Map (Variant 1: Leaflet / OpenStreetMap) */}
+            {/* Right Column: Interactive Branches Map (Google Maps) */}
             <div className="home-branches-right-col">
               <HomeBranchesInteractiveMap
                 locale={locale}

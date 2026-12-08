@@ -5,8 +5,7 @@ import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import type { DownloadItem } from "@/data/downloadsData";
 import { DownloadItemRow } from "@/components/ui/DownloadItemRow";
-import { generateMedicalPdf } from "@/lib/pdfGenerator";
-import { Icon } from "@/components/ui/Icon";
+import { triggerMedicalPdfDownload } from "@/lib/pdfGenerator";
 
 interface SpecialtyDownloadsSectionProps {
   category:
@@ -47,15 +46,7 @@ export function SpecialtyDownloadsSection({
     setDownloadSuccessId(item.id);
 
     try {
-      const blob = generateMedicalPdf(item, locale);
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = `${item.id}-nabiota-mvz.pdf`;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
+      triggerMedicalPdfDownload(item, locale);
     } catch (err) {
       console.error("PDF generation error:", err);
     }

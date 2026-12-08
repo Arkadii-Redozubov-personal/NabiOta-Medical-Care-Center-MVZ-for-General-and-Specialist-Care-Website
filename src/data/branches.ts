@@ -6,6 +6,7 @@ export interface BranchConfig {
   lat: number;
   lng: number;
   googleMapsUrl: string;
+  mapEmbedUrl: string;
 }
 
 export const branchesConfig: BranchConfig[] = [
@@ -17,6 +18,7 @@ export const branchesConfig: BranchConfig[] = [
     lat: 51.1963,
     lng: 6.4385,
     googleMapsUrl: "https://www.google.com/maps/dir/?api=1&destination=Bismarckstr.+106%2C+41061+M%C3%B6nchengladbach",
+    mapEmbedUrl: "https://maps.google.com/maps?q=Bismarckstr.%20106%2C%2041061%20M%C3%B6nchengladbach&t=&z=15&ie=UTF8&iwloc=&output=embed",
   },
   {
     id: "viersen",
@@ -26,6 +28,7 @@ export const branchesConfig: BranchConfig[] = [
     lat: 51.2558,
     lng: 6.3916,
     googleMapsUrl: "https://www.google.com/maps/dir/?api=1&destination=Hauptstr.+76%2C+41747+Viersen",
+    mapEmbedUrl: "https://maps.google.com/maps?q=Theodor-Heuss-Platz%2010%2C%2041747%20Viersen&t=&z=15&ie=UTF8&iwloc=&output=embed",
   },
   {
     id: "dus",
@@ -35,6 +38,7 @@ export const branchesConfig: BranchConfig[] = [
     lat: 51.2589,
     lng: 6.8042,
     googleMapsUrl: "https://www.google.com/maps/dir/?api=1&destination=M%C3%BCnsterstr.+519%2C+40472+D%C3%BCsseldorf",
+    mapEmbedUrl: "https://maps.google.com/maps?q=M%C3%BCnsterstr.%20519%2C%2040472%20D%C3%BCsseldorf&t=&z=15&ie=UTF8&iwloc=&output=embed",
   },
 ];
 
@@ -108,10 +112,10 @@ export const contactBranchLocations: ContactBranchLocation[] = [
   },
   {
     city: "Düsseldorf",
-    addressTitle: "Königsallee 60F, 40212 Düsseldorf",
-    addressUrl: "https://www.google.com/maps/dir/?api=1&destination=K%C3%B6nigsallee+60F%2C+40212+D%C3%BCsseldorf",
-    mapEmbedUrl: "https://maps.google.com/maps?q=K%C3%B6nigsallee%2060F%2C%2040212%20D%C3%BCsseldorf&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    qrImageUrl: "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fdir%2F%3Fapi%3D1%26destination%3DK%C3%B6nigsallee%2B60F%252C%2B40212%2BD%C3%BCsseldorf",
+    addressTitle: "Münsterstr. 519, 40472 Düsseldorf",
+    addressUrl: "https://www.google.com/maps/dir/?api=1&destination=M%C3%BCnsterstr.+519%2C+40472+D%C3%BCsseldorf",
+    mapEmbedUrl: "https://maps.google.com/maps?q=M%C3%BCnsterstr.%20519%2C%2040472%20D%C3%BCsseldorf&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    qrImageUrl: "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fdir%2F%3Fapi%3D1%26destination%3DM%C3%BCnsterstr.%2B519%252C%2B40472%2BD%C3%BCsseldorf",
     patientPhone: "0211 8302 5546",
     patientPhoneUrl: "+4921183025546",
     colleaguePhone: "0211 8302 5546",

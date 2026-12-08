@@ -6,7 +6,7 @@ import { getDictionary } from "@/dictionaries";
 import type { DownloadItem } from "@/data/downloadsData";
 import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
 import { DownloadItemRow } from "@/components/ui/DownloadItemRow";
-import { generateMedicalPdf } from "@/lib/pdfGenerator";
+import { triggerMedicalPdfDownload } from "@/lib/pdfGenerator";
 
 interface DownloadCenterProps {
   locale?: Locale;
@@ -67,15 +67,7 @@ export function DownloadCenter({
     setDownloadSuccessId(item.id);
 
     try {
-      const blob = generateMedicalPdf(item, locale);
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = `${item.id}-nabiota-mvz.pdf`;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
+      triggerMedicalPdfDownload(item, locale);
     } catch (err) {
       console.error("PDF generation error:", err);
     }
